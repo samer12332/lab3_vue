@@ -1,0 +1,62 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Cozy Sneakers",
+      "description": "High-quality sneakers that go with everything you wear.",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/01/7341621/1.jpg?5299",
+      "badge": "NEW",
+      "price": 120,
+      "discount": 20,
+      "stock": 10,
+      "tags": [
+        "Fashion",
+        "Casual",
+        "Sport"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Running Shoes",
+      "description": "Built for speed and comfort on any terrain.",
+      "image": "https://runkeeper.com/cms/wp-content/uploads/sites/4/2021/04/SS23_GEL-CUMULUS-25_Highlight_CHIASI0016_SH09_03_FINAL.jpg",
+      "badge": "",
+      "price": 90,
+      "discount": 10,
+      "stock": 5,
+      "tags": [
+        "Sport",
+        "Running"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Casual Boots",
+      "description": "Rugged boots for everyday adventures.",
+      "image": "https://eg.jumia.is/unsafe/fit-in/500x500/filters:fill(white)/product/36/5079331/1.jpg?9123",
+      "badge": "SALE",
+      "price": 150,
+      "discount": 0,
+      "stock": 8,
+      "tags": [
+        "Casual",
+        "Winter"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Flip Flops",
+      "description": "Light and breezy for sunny days.",
+      "image": "https://ecdn.speedsize.com/90526ea8-ead7-46cf-ba09-f3be94be750a/www.boggi.com/dw/image/v2/BBBS_PRD/on/demandware.static/-/Sites-BoggiCatalog/default/dw0360a58e/images/hi-res/BO23P061905_1.jpeg",
+      "badge": "",
+      "price": 30,
+      "discount": 50,
+      "stock": 20,
+      "tags": [
+        "Summer",
+        "Casual"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
