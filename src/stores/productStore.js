@@ -17,7 +17,7 @@ export const useProductStore = defineStore('product', () => {
   }
 
   const decreaseStock = async (productId) => {
-    const product = products.value.find((p) => p.id === productId)
+    const product = products.value.find((p) => String(p.id) === String(productId))
 
     if (!product || product.stock <= 0) return
 
@@ -29,7 +29,7 @@ export const useProductStore = defineStore('product', () => {
     const result = await api.update(productId, updatedProduct)
 
     if (result) {
-      const index = products.value.findIndex((p) => p.id === productId)
+      const index = products.value.findIndex((p) => String(p.id) === String(productId))
       products.value[index] = result
     }
 
@@ -37,7 +37,7 @@ export const useProductStore = defineStore('product', () => {
   }
 
   const increaseStock = async (id, qty) => {
-    const product = products.value.find((p) => p.id === id)
+    const product = products.value.find((p) => String(p.id) === String(id))
 
     const updatedProduct = {
       ...product,
@@ -48,7 +48,7 @@ export const useProductStore = defineStore('product', () => {
   }
 
   const getProductById = (id) => {
-    return products.value.find((p) => p.id === Number(id))
+    return products.value.find((p) => String(p.id) === String(id))
   }
 
   return {

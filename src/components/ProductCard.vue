@@ -20,16 +20,18 @@ const discountedPrice = computed(() => {
   <div class="card h-100 shadow-sm">
     <img :src="product.image" class="card-img-top" alt="product image" />
 
-    <div class="card-body">
-      <span
-        v-if="product.badge"
-        class="badge mb-2"
-        :class="product.badge === 'NEW' ? 'text-bg-success' : 'text-bg-warning'"
-      >
-        {{ product.badge }}
-      </span>
+    <div class="card-body d-flex flex-column">
+      <div class="d-flex align-items-start justify-content-between gap-2 mb-2">
+        <h5 class="card-title mb-0">{{ product.name }}</h5>
 
-      <h5 class="card-title">{{ product.name }}</h5>
+        <span
+          v-if="product.badge"
+          class="badge flex-shrink-0"
+          :class="product.badge === 'NEW' ? 'text-bg-success' : 'text-bg-warning'"
+        >
+          {{ product.badge }}
+        </span>
+      </div>
 
       <p>
         <span class="fw-bold text-primary me-2">${{ discountedPrice }}</span>
@@ -38,7 +40,7 @@ const discountedPrice = computed(() => {
         </span>
       </p>
 
-      <div class="d-flex gap-2">
+      <div class="d-flex gap-2 mt-auto">
         <RouterLink :to="`/product/${product.id}`" class="btn btn-outline-dark"> View </RouterLink>
 
         <button

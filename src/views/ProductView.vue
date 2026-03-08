@@ -13,7 +13,7 @@ const product = computed(() => {
 })
 
 const relatedProducts = computed(() => {
-  return productStore.products.filter((p) => p.id !== Number(route.params.id))
+  return productStore.products.filter((p) => String(p.id) !== String(route.params.id))
 })
 </script>
 
